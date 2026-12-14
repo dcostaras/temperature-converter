@@ -4,8 +4,6 @@
    [reagent.dom.client :as rdc]
    [temperature-converter.ui :as ui]))
 
-(defonce app-state (r/atom nil))
-
 (defn app []
   [:main
    [:h1 "Temperature Converter"]
