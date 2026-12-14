@@ -1,0 +1,17 @@
+{
+  "name": "temperature-converter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "clojure -M:dev watch app",
+    "release": "clojure -M:dev release app",
+    "test": "clojure -X:test"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "shadow-cljs": "3.6.0"
+  }
+}

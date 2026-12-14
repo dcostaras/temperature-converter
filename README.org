@@ -1,0 +1,47 @@
+#+title: Temperature Converter
+
+A small ClojureScript / Reagent application. Conversion logic lives in
+=.cljc= so it is shared between the browser UI and the JVM test suite.
+
+* Setup
+
+#+begin_src shell
+npm install
+#+end_src
+
+* Development
+
+Starts shadow-cljs with hot reload and an nREPL on port 9000. The app is served
+at http://localhost:8080.
+
+#+begin_src shell
+clojure -M:dev watch app
+#+end_src
+
+* Tests
+
+Runs the =clojure.test= suite for the shared logic on the JVM.
+
+#+begin_src shell
+clojure -X:test
+#+end_src
+
+* Release build
+
+Produces an advanced-compiled bundle in =public/js=.
+
+#+begin_src shell
+clojure -M:dev release app
+#+end_src
+
+* Layout
+
+| Path                                             | Purpose                            |
+|--------------------------------------------------+------------------------------------|
+| =src/main/temperature_converter/logic.cljc=      | Pure conversion functions (shared) |
+| =src/test/temperature_converter/logic_test.cljc= | =clojure.test= suite               |
+| =src/main/temperature_converter/ui.cljs=         | Reagent UI                         |
+| =src/main/temperature_converter/core.cljs=       | App entry point                    |
+| =public/=                                        | Static assets and compiled output  |
+| =deps.edn=                                       | Dependencies and aliases           |
+| =shadow-cljs.edn=                                | Build configuration                |

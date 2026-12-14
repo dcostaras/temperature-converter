@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+.shadow-cljs/
+public/js/
+.cpcache/
+.nrepl-port
+.clj-kondo/.cache/
+.lsp/.cache/
+*.log
+.DS_Store
